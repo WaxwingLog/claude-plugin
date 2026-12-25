@@ -18,7 +18,7 @@ You can also send a photo of a meal if your assistant can pass photos on. Waxwin
 
 ## What you need
 
-A Waxwing account with an active plan. Create an account at https://waxwinglog.com, then choose a plan in the iPhone, iPad or Android app.
+A Waxwing account with an active plan. See https://waxwinglog.com to get started.
 
 ## What the plugin contains
 
@@ -53,3 +53,7 @@ You can download your meals as CSV or JSON, without day notes or photos, from th
 Setup steps and troubleshooting: https://mcp.waxwinglog.com/
 
 Email: support@waxwinglog.com
+
+## License
+
+MIT, see [LICENSE](LICENSE). The license does not cover the Waxwing: Food Log name or logo, including `.claude-plugin/icon.png`. All rights to those are reserved.
