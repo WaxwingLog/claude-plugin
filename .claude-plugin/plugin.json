@@ -1,0 +1,15 @@
+{
+  "name": "waxwing",
+  "displayName": "Waxwing: Food Log",
+  "version": "1.0.0",
+  "description": "Keep a food log by telling your assistant what you ate. No calorie counting.",
+  "author": {
+    "name": "Waxwing: Food Log",
+    "url": "https://waxwinglog.com"
+  },
+  "license": "MIT",
+  "homepage": "https://mcp.waxwinglog.com/",
+  "supportUrl": "https://waxwinglog.com/support",
+  "privacyPolicyUrl": "https://waxwinglog.com/privacy-policy",
+  "termsOfServiceUrl": "https://waxwinglog.com/terms-of-service"
+}
