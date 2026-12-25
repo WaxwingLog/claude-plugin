@@ -56,4 +56,4 @@ Email: support@waxwinglog.com
 
 ## License
 
-MIT, see [LICENSE](LICENSE). The license does not cover the Waxwing: Food Log name or logo, including `.claude-plugin/icon.png`. All rights to those are reserved.
+MIT, see [LICENSE](LICENSE). The license does not cover the Waxwing: Food Log name or logo. All rights to those are reserved.
