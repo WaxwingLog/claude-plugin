@@ -53,3 +53,7 @@ You can download your meals as CSV or JSON, without day notes or photos, from th
 Setup steps and troubleshooting: https://mcp.waxwinglog.com/
 
 Email: support@waxwinglog.com
+
+## License
+
+MIT, see [LICENSE](LICENSE). The license does not cover the Waxwing: Food Log name or logo, including `.claude-plugin/icon.png`. All rights to those are reserved.
